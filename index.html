@@ -3,170 +3,440 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Know your F1 drivers.</title>
+    <meta name="description" content="Meet every Formula 1 team and driver of the 2026 season: standings, wins, titles and nicknames.">
+    <title>Know Your F1 Drivers | 2026 Season</title>
+    <link rel="icon" href="images/F1 logo.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>FORMULA 1 TEAMS AND DRIVERS</h1>
-  
-<div class="team-container">
-    <div class="driver left-slide">
-        <img src="/images/1.1.jpg" alt="Lando Norris">
-        <p class="driver-info">GP Wins: 11<br>World Championships: 1<br>
-            AKA: Last Lap Lando, Blando Noris</p>
-    </div>
-    <div class="driver right-slide">
-        <img src="/images/2.2.jpg" alt="Oscar Piastri">
-        <p class="driver-info">GP Wins: 9<br>AKA: The monk</p>
-    </div>
-    <div class="team-front">
-         <h2 class="Team-label">McLaren</h2>
-        <img src="/images/mclaren.jpg" alt="mclaren">
-    </div>
-</div>
 
-<div class="team-container">
-    <div class="driver left-slide">
-        <img src="/images/3.3.jpg" alt="George Russell">
-        <p class="driver-info">GP Wins: 6<br>AKA: Mr. Saturday</p>
-    </div>
-    <div class="driver right-slide">
-        <img src="/images/4.4.jpg" alt="Kimi Antonelli">
-        <p class="driver-info">GP Wins: 1<br>AKA: Senninha</p>
-    </div>
-    <div class="team-front">
-         <h2 class="Team-label">Mercedes</h2>
-        <img src="/images/mercedes.jpg" alt="Mercedes">
-    </div>
-</div>
+<header class="hero">
+    <p class="eyebrow">2026 Season</p>
+    <h1>Formula 1 <span>Teams &amp; Drivers</span></h1>
+    <p class="lede">22 drivers, 11 teams. Hover over a team (or tap it on your phone) to see its drivers.</p>
 
+    <ul class="season-facts">
+        <li><strong>Kimi Antonelli</strong><span>2026 Drivers' Champion</span></li>
+        <li><strong>Mercedes</strong><span>2026 Constructors' Champions</span></li>
+        <li><strong>Abu Dhabi</strong><span>Season finale, 6 Dec</span></li>
+    </ul>
+    <p class="updated">Stats are correct after the Qatar GP (Round 22 of 23). Teams are listed in Constructors' Championship order.</p>
+</header>
 
-<div class="team-container">
-    <div class="driver left-slide">
-        <img src="/images/5.5.jpg" alt="Charles Leclerc">
-        <p class="driver-info">GP Wins: 8<br>AKA: Il Predestinato</p>
-    </div>
-    <div class="driver right-slide">
-        <img src="/images/6.6.jpg" alt="Lewis Hamilton">
-        <p class="driver-info">GP Wins: 105<br>World Championships:7<br>AKA: Billion Dollar Man</p>
-    </div>
-    <div class="team-front">
-         <h2 class="Team-label">Ferrari</h2>
-        <img src="/images/ferrari.jpg" alt="Ferrari">
-    </div>
-</div>
+<main class="teams">
 
-<div class="team-container">
-    <div class="driver left-slide">
-        <img src="/images/25.25.png" alt="Isack Hadjar">
-        <p class="driver-info">GP Wins: 0<br>AKA: le Petit Prost</p>
-    </div>
-    <div class="driver right-slide">
-        <img src="/images/8.8.jpg" alt="Max Verstappen">
-        <p class="driver-info">GP Wins: 71<br>AKA: Mad Max</p>
-    </div>
+<!-- ===================== MERCEDES ===================== -->
+<article class="team" style="--team:#27F4D2" tabindex="0" aria-label="Mercedes, show drivers">
+    <figure class="driver driver--left">
+        <img src="images/4.4.jpg" srcset="images/4.4.jpg 400w, images/4.jpg 721w" sizes="(max-width: 760px) 90vw, 300px" alt="Kimi Antonelli" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Kimi Antonelli <span class="num">#12</span></h3>
+            <p class="title-badge">2026 World Champion 🏆</p>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P1</dd></div>
+                <div><dt>Points</dt><dd>427</dd></div>
+                <div><dt>2026 wins</dt><dd>10</dd></div>
+                <div><dt>Total wins</dt><dd>10</dd></div>
+            </dl>
+            <p class="aka">AKA “Senninha”</p>
+        </figcaption>
+    </figure>
     <div class="team-front">
-         <h2 class="Team-label">RedBull</h2>
-        <img src="/images/redbull.jpg" alt="RedBull">
+        <h2 class="team-label">Mercedes</h2>
+        <img src="images/mercedes.jpg" alt="Mercedes F1 car">
+        <p class="team-meta">P1 · 709 pts</p>
     </div>
-</div>
-<div class="team-container">
-    <div class="driver left-slide">
-        <img src="/images/26.26.png" alt="Arvid Lindblad">
-        <p class="driver-info">GP Wins: 0<br>AKA: Arvid Spindblad</p>
-    </div>
-    <div class="driver right-slide">
-        <img src="/images/10.10.jpg" alt="Liam Lawson">
-        <p class="driver-info">GP Wins: 0<br>AKA: The shield</p>
-    </div>
+    <figure class="driver driver--right">
+        <img src="images/3.3.jpg" srcset="images/3.3.jpg 400w, images/3.jpg 715w" sizes="(max-width: 760px) 90vw, 300px" alt="George Russell" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>George Russell <span class="num">#63</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P3</dd></div>
+                <div><dt>Points</dt><dd>282</dd></div>
+                <div><dt>2026 wins</dt><dd>3</dd></div>
+                <div><dt>Total wins</dt><dd>8</dd></div>
+            </dl>
+            <p class="aka">AKA “Mr. Saturday”</p>
+        </figcaption>
+    </figure>
+</article>
+
+<!-- ===================== FERRARI ===================== -->
+<article class="team" style="--team:#E8002D" tabindex="0" aria-label="Ferrari, show drivers">
+    <figure class="driver driver--left">
+        <img src="images/5.5.jpg" srcset="images/5.5.jpg 400w, images/5.jpg 725w" sizes="(max-width: 760px) 90vw, 300px" alt="Charles Leclerc" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Charles Leclerc <span class="num">#16</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P6</dd></div>
+                <div><dt>Points</dt><dd>256</dd></div>
+                <div><dt>2026 wins</dt><dd>1</dd></div>
+                <div><dt>Total wins</dt><dd>9</dd></div>
+            </dl>
+            <p class="aka">AKA “Il Predestinato”</p>
+        </figcaption>
+    </figure>
     <div class="team-front">
-         <h2 class="Team-label">Racing Bulls</h2>
-        <img src="/images/racingulls.jpg" alt="Racing Bulls">
+        <h2 class="team-label">Ferrari</h2>
+        <img src="images/ferrari.jpg" alt="Ferrari F1 car">
+        <p class="team-meta">P2 · 531 pts</p>
     </div>
-</div>
-<div class="team-container">
-    <div class="driver left-slide">
-        <img src="/images/11.11.jpg" alt="Alexander Albon">
-        <p class="driver-info">GP Wins: 0<br>AKA: Albono</p>
-    </div>
-    <div class="driver right-slide">
-        <img src="/images/12.12.jpg" alt="Carlos Sainz">
-        <p class="driver-info">GP Wins: 4<br>AKA: Smooth Operator</p>
-    </div>
+    <figure class="driver driver--right">
+        <img src="images/6.6.jpg" srcset="images/6.6.jpg 400w, images/6.jpg 723w" sizes="(max-width: 760px) 90vw, 300px" alt="Lewis Hamilton" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Lewis Hamilton <span class="num">#44</span></h3>
+            <p class="title-badge">7× World Champion 🏆</p>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P4</dd></div>
+                <div><dt>Points</dt><dd>275</dd></div>
+                <div><dt>2026 wins</dt><dd>1</dd></div>
+                <div><dt>Total wins</dt><dd>106</dd></div>
+            </dl>
+            <p class="aka">AKA “Billion Dollar Man”</p>
+        </figcaption>
+    </figure>
+</article>
+
+<!-- ===================== RED BULL ===================== -->
+<article class="team" style="--team:#3671C6" tabindex="0" aria-label="Red Bull Racing, show drivers">
+    <figure class="driver driver--left">
+        <img src="images/8.8.jpg" srcset="images/8.8.jpg 400w, images/8.jpg 672w" sizes="(max-width: 760px) 90vw, 300px" alt="Max Verstappen" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Max Verstappen <span class="num">#3</span></h3>
+            <p class="title-badge">4× World Champion 🏆</p>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P2</dd></div>
+                <div><dt>Points</dt><dd>316</dd></div>
+                <div><dt>2026 wins</dt><dd>4</dd></div>
+                <div><dt>Total wins</dt><dd>75</dd></div>
+            </dl>
+            <p class="aka">AKA “Mad Max”</p>
+        </figcaption>
+    </figure>
     <div class="team-front">
-         <h2 class="Team-label">Williams</h2>
-        <img src="/images/williams.jpeg" alt="Williams">
+        <h2 class="team-label">Red Bull Racing</h2>
+        <img src="images/redbull.jpg" alt="Red Bull Racing F1 car">
+        <p class="team-meta">P3 · 456 pts</p>
     </div>
-</div>
-<div class="team-container">
-    <div class="driver left-slide">
-        <img src="/images/13.13.jpg" alt="Fernando Alonso">
-        <p class="driver-info">GP Wins: 32<br>World Championships: 2<br>AKA: Magic Alonso</p>
-    </div>
-    <div class="driver right-slide">
-        <img src="/images/14.14.jpg" alt="Lance Stroll">
-        <p class="driver-info">GP Wins: 0<br>AKA: Sir Lance a Lot</p>
-    </div>
+    <figure class="driver driver--right">
+        <img src="images/25.25.png" srcset="images/25.25.png 400w, images/25.png 662w" sizes="(max-width: 760px) 90vw, 300px" alt="Isack Hadjar" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Isack Hadjar <span class="num">#6</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P8</dd></div>
+                <div><dt>Points</dt><dd>126</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>0</dd></div>
+            </dl>
+            <p class="aka">AKA “Le Petit Prost”</p>
+        </figcaption>
+    </figure>
+</article>
+
+<!-- ===================== McLAREN ===================== -->
+<article class="team" style="--team:#FF8000" tabindex="0" aria-label="McLaren, show drivers">
+    <figure class="driver driver--left">
+        <img src="images/1.1.jpg" srcset="images/1.1.jpg 400w, images/1.jpg 719w" sizes="(max-width: 760px) 90vw, 300px" alt="Lando Norris" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Lando Norris <span class="num">#1</span></h3>
+            <p class="title-badge">2025 World Champion 🏆</p>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P5</dd></div>
+                <div><dt>Points</dt><dd>274</dd></div>
+                <div><dt>2026 wins</dt><dd>3</dd></div>
+                <div><dt>Total wins</dt><dd>14</dd></div>
+            </dl>
+            <p class="aka">AKA “Last Lap Lando”</p>
+        </figcaption>
+    </figure>
     <div class="team-front">
-         <h2 class="Team-label">Aston Martin</h2>
-        <img src="/images/astonmartin.jpg" alt="Aston Martin">
+        <h2 class="team-label">McLaren</h2>
+        <img src="images/mclaren.jpg" alt="McLaren F1 car">
+        <p class="team-meta">P4 · 456 pts</p>
     </div>
-</div>
-<div class="team-container">
-    <div class="driver left-slide">
-        <img src="/images/17.17.jpg" alt="Oliver Bearman">
-        <p class="driver-info">GP Wins: 0<br>AKA: Ollie</p>
-    </div>
-    <div class="driver right-slide">
-        <img src="/images/18.18.jpg" alt="Esteban Ocon">
-        <p class="driver-info">GP Wins: 1<br>AKA: Estie Bestie</p>
-    </div>
+    <figure class="driver driver--right">
+        <img src="images/2.2.jpg" srcset="images/2.2.jpg 400w, images/2.jpg 726w" sizes="(max-width: 760px) 90vw, 300px" alt="Oscar Piastri" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Oscar Piastri <span class="num">#81</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P7</dd></div>
+                <div><dt>Points</dt><dd>182</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>9</dd></div>
+            </dl>
+            <p class="aka">AKA “The Monk”</p>
+        </figcaption>
+    </figure>
+</article>
+
+<!-- ===================== RACING BULLS ===================== -->
+<article class="team" style="--team:#6692FF" tabindex="0" aria-label="Racing Bulls, show drivers">
+    <figure class="driver driver--left">
+        <img src="images/10.10.jpg" srcset="images/10.10.jpg 400w, images/10.jpg 728w" sizes="(max-width: 760px) 90vw, 300px" alt="Liam Lawson" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Liam Lawson <span class="num">#30</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P9</dd></div>
+                <div><dt>Points</dt><dd>91</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>0</dd></div>
+            </dl>
+            <p class="aka">AKA “The Shield”</p>
+        </figcaption>
+    </figure>
     <div class="team-front">
-         <h2 class="Team-label">Haas F1 Team</h2>
-        <img src="/images/haas.jpg" alt="Haas F1 Team">
+        <h2 class="team-label">Racing Bulls</h2>
+        <img src="images/racingulls.jpg" alt="Racing Bulls F1 car">
+        <p class="team-meta">P5 · 116 pts</p>
     </div>
-</div>
-<div class="team-container">
-    <div class="driver left-slide">
-        <img src="/images/19.19.jpg" alt="Pierre Gasly">
-        <p class="driver-info">GP Wins: 1<br>AKA: Calamar</p>
-    </div>
-    <div class="driver right-slide">
-        <img src="/images/20.20.jpg" alt="Franco Colapinto">
-        <p class="driver-info">GP Wins: 0<br>AKA: Fran</p>
-    </div>
+    <figure class="driver driver--right">
+        <img src="images/26.26.png" srcset="images/26.26.png 400w, images/26.png 642w" sizes="(max-width: 760px) 90vw, 300px" alt="Arvid Lindblad" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Arvid Lindblad <span class="num">#41</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P11</dd></div>
+                <div><dt>Points</dt><dd>38</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>0</dd></div>
+            </dl>
+            <p class="aka">AKA “Arvid Spindblad” · Rookie</p>
+        </figcaption>
+    </figure>
+</article>
+
+<!-- ===================== ALPINE ===================== -->
+<article class="team" style="--team:#FF87BC" tabindex="0" aria-label="Alpine, show drivers">
+    <figure class="driver driver--left">
+        <img src="images/19.19.jpg" srcset="images/19.19.jpg 400w, images/19.jpg 726w" sizes="(max-width: 760px) 90vw, 300px" alt="Pierre Gasly" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Pierre Gasly <span class="num">#10</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P10</dd></div>
+                <div><dt>Points</dt><dd>52</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>1</dd></div>
+            </dl>
+            <p class="aka">AKA “Calamar”</p>
+        </figcaption>
+    </figure>
     <div class="team-front">
-         <h2 class="Team-label">Alpine</h2>
-        <img src="/images/alpine.jpg" alt="Alpine">
+        <h2 class="team-label">Alpine</h2>
+        <img src="images/alpine.jpg" alt="Alpine F1 car">
+        <p class="team-meta">P6 · 87 pts</p>
     </div>
-</div>
-<div class="team-container">
-    <div class="driver left-slide">
-        <img src="/images/23.23.png" alt="Niko Hulkenberg">
-        <p class="driver-info">GP Wins: 0<br>AKA: The Hulk</p>
-    </div>
-    <div class="driver right-slide">
-        <img src="/images/24.24.png" alt="Gabriel Bortoleto">
-        <p class="driver-info">GP Wins: 0<br>AKA: Borboleta</p>
-    </div>
+    <figure class="driver driver--right">
+        <img src="images/20.20.jpg" srcset="images/20.20.jpg 400w, images/20.jpg 706w" sizes="(max-width: 760px) 90vw, 300px" alt="Franco Colapinto" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Franco Colapinto <span class="num">#43</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P12</dd></div>
+                <div><dt>Points</dt><dd>35</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>0</dd></div>
+            </dl>
+            <p class="aka">AKA “Fran”</p>
+        </figcaption>
+    </figure>
+</article>
+
+<!-- ===================== HAAS ===================== -->
+<article class="team" style="--team:#B6BABD" tabindex="0" aria-label="Haas F1 Team, show drivers">
+    <figure class="driver driver--left">
+        <img src="images/17.17.jpg" srcset="images/17.17.jpg 400w, images/17.jpg 724w" sizes="(max-width: 760px) 90vw, 300px" alt="Oliver Bearman" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Oliver Bearman <span class="num">#87</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P13</dd></div>
+                <div><dt>Points</dt><dd>23</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>0</dd></div>
+            </dl>
+            <p class="aka">AKA “Ollie”</p>
+        </figcaption>
+    </figure>
     <div class="team-front">
-         <h2 class="Team-label">Audi</h2>
-        <img src="/images/audi.jpg" alt="Audi">
+        <h2 class="team-label">Haas F1 Team</h2>
+        <img src="images/haas.jpg" alt="Haas F1 car">
+        <p class="team-meta">P7 · 31 pts</p>
     </div>
-</div>
-<div class="team-container">
-    <div class="driver left-slide">
-        <img src="/images/21.21.png" alt="Sergio Perez">
-        <p class="driver-info">GP Wins: 6<Br>AKA: Checo</p>
-    </div>
-    <div class="driver right-slide">
-        <img src="/images/22.22.png" alt="Valtteri Bottas">
-        <p class="driver-info">GP Wins: 10<br>AKA: Robottas</p>
-    </div>
+    <figure class="driver driver--right">
+        <img src="images/18.18.jpg" srcset="images/18.18.jpg 400w, images/18.jpg 724w" sizes="(max-width: 760px) 90vw, 300px" alt="Esteban Ocon" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Esteban Ocon <span class="num">#31</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P17</dd></div>
+                <div><dt>Points</dt><dd>7</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>1</dd></div>
+            </dl>
+            <p class="aka">AKA “Estie Bestie”</p>
+            <p class="note">Raced rounds 1–19. Rafael Câmara took the seat from round 20.</p>
+        </figcaption>
+    </figure>
+</article>
+
+<!-- ===================== AUDI ===================== -->
+<article class="team" style="--team:#F50537" tabindex="0" aria-label="Audi, show drivers">
+    <figure class="driver driver--left">
+        <img src="images/24.24.png" srcset="images/24.24.png 400w, images/24.png 645w" sizes="(max-width: 760px) 90vw, 300px" alt="Gabriel Bortoleto" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Gabriel Bortoleto <span class="num">#5</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P14</dd></div>
+                <div><dt>Points</dt><dd>15</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>0</dd></div>
+            </dl>
+            <p class="aka">AKA “Borboleta”</p>
+        </figcaption>
+    </figure>
     <div class="team-front">
-         <h2 class="Team-label">Cadillac</h2>
-        <img src="/images/cadillac.jpg" alt="Ferrari">
+        <h2 class="team-label">Audi</h2>
+        <img src="images/audi.jpg" alt="Audi F1 car">
+        <p class="team-meta">P8 · 29 pts</p>
     </div>
-</div>
+    <figure class="driver driver--right">
+        <img src="images/23.23.png" srcset="images/23.23.png 400w, images/23.png 657w" sizes="(max-width: 760px) 90vw, 300px" alt="Nico Hülkenberg" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Nico Hülkenberg <span class="num">#27</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P15</dd></div>
+                <div><dt>Points</dt><dd>14</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>0</dd></div>
+            </dl>
+            <p class="aka">AKA “The Hulk”</p>
+        </figcaption>
+    </figure>
+</article>
+
+<!-- ===================== WILLIAMS ===================== -->
+<article class="team" style="--team:#64C4FF" tabindex="0" aria-label="Williams, show drivers">
+    <figure class="driver driver--left">
+        <img src="images/12.12.jpg" srcset="images/12.12.jpg 400w, images/12.jpg 727w" sizes="(max-width: 760px) 90vw, 300px" alt="Carlos Sainz" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Carlos Sainz <span class="num">#55</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P16</dd></div>
+                <div><dt>Points</dt><dd>11</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>4</dd></div>
+            </dl>
+            <p class="aka">AKA “Smooth Operator”</p>
+        </figcaption>
+    </figure>
+    <div class="team-front">
+        <h2 class="team-label">Williams</h2>
+        <img src="images/williams.jpeg" alt="Williams F1 car">
+        <p class="team-meta">P9 · 16 pts</p>
+    </div>
+    <figure class="driver driver--right">
+        <img src="images/11.11.jpg" srcset="images/11.11.jpg 400w, images/11.jpg 720w" sizes="(max-width: 760px) 90vw, 300px" alt="Alexander Albon" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Alexander Albon <span class="num">#23</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P19</dd></div>
+                <div><dt>Points</dt><dd>5</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>0</dd></div>
+            </dl>
+            <p class="aka">AKA “Albono”</p>
+        </figcaption>
+    </figure>
+</article>
+
+<!-- ===================== ASTON MARTIN ===================== -->
+<article class="team" style="--team:#229971" tabindex="0" aria-label="Aston Martin, show drivers">
+    <figure class="driver driver--left">
+        <img src="images/13.13.jpg" srcset="images/13.13.jpg 400w, images/13.jpg 733w" sizes="(max-width: 760px) 90vw, 300px" alt="Fernando Alonso" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Fernando Alonso <span class="num">#14</span></h3>
+            <p class="title-badge">2× World Champion 🏆</p>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P18</dd></div>
+                <div><dt>Points</dt><dd>7</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>32</dd></div>
+            </dl>
+            <p class="aka">AKA “Magic Alonso”</p>
+        </figcaption>
+    </figure>
+    <div class="team-front">
+        <h2 class="team-label">Aston Martin</h2>
+        <img src="images/astonmartin.jpg" alt="Aston Martin F1 car">
+        <p class="team-meta">P10 · 7 pts</p>
+    </div>
+    <figure class="driver driver--right">
+        <img src="images/14.14.jpg" srcset="images/14.14.jpg 400w, images/14.jpg 713w" sizes="(max-width: 760px) 90vw, 300px" alt="Lance Stroll" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Lance Stroll <span class="num">#18</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P22</dd></div>
+                <div><dt>Points</dt><dd>0</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>0</dd></div>
+            </dl>
+            <p class="aka">AKA “Sir Lance-a-Lot”</p>
+        </figcaption>
+    </figure>
+</article>
+
+<!-- ===================== CADILLAC ===================== -->
+<article class="team" style="--team:#D9D9D9" tabindex="0" aria-label="Cadillac, show drivers">
+    <figure class="driver driver--left">
+        <img src="images/21.21.png" srcset="images/21.21.png 400w, images/21.png 640w" sizes="(max-width: 760px) 90vw, 300px" alt="Sergio Pérez" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Sergio Pérez <span class="num">#11</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P24</dd></div>
+                <div><dt>Points</dt><dd>0</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>6</dd></div>
+            </dl>
+            <p class="aka">AKA “Checo”</p>
+        </figcaption>
+    </figure>
+    <div class="team-front">
+        <h2 class="team-label">Cadillac</h2>
+        <img src="images/cadillac.jpg" alt="Cadillac F1 car">
+        <p class="team-meta">P11 · 0 pts · New team</p>
+    </div>
+    <figure class="driver driver--right">
+        <img src="images/22.22.png" srcset="images/22.22.png 400w, images/22.png 664w" sizes="(max-width: 760px) 90vw, 300px" alt="Valtteri Bottas" loading="lazy">
+        <figcaption class="driver-info">
+            <h3>Valtteri Bottas <span class="num">#77</span></h3>
+            <dl class="stats">
+                <div><dt>Standing</dt><dd>P23</dd></div>
+                <div><dt>Points</dt><dd>0</dd></div>
+                <div><dt>2026 wins</dt><dd>0</dd></div>
+                <div><dt>Total wins</dt><dd>10</dd></div>
+            </dl>
+            <p class="aka">AKA “Robottas”</p>
+        </figcaption>
+    </figure>
+</article>
+
+</main>
+
+<footer class="site-footer">
+    <p>Know Your F1 Drivers · 2026 season · Stats after Round 22 (Qatar GP)</p>
+</footer>
+
+<script>
+    // On touch screens there is no hover, so tapping a team opens or closes it.
+    document.querySelectorAll('.team').forEach(function (team) {
+        function toggle() {
+            var isOpen = team.classList.toggle('open');
+            team.setAttribute('aria-expanded', isOpen);
+        }
+        team.setAttribute('aria-expanded', 'false');
+        team.addEventListener('click', function (e) {
+            if (window.matchMedia('(hover: none)').matches) toggle();
+        });
+        team.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+        });
+    });
+</script>
 </body>
 </html>
